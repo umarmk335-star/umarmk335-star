@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Umar Farooq 👋
 
-<!--
-**umarmk335-star/umarmk335-star** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student interested in Python and Deep Learning.
 
-Here are some ideas to get you started:
+## 🔭 Featured Project
+**Brain Stroke and Tumor Detection using Deep Learning**
+Detects stroke and tumor from medical images.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Skills
+Python, [TensorFlow/PyTorch], [SQL], Git, GitHub
+
+## 🌱 Currently Learning
+[DSA, machine learning, etc.]
+
+## 📫 Contact
+- Email: umarmk335@gmail.com
+- LinkedIn: https://www.linkedin.com/in/umar-farooq-makandar/
+
+Open to internship and software developer opportunities.
